@@ -9,7 +9,7 @@ I work on hadron and nuclear physics, and I build generative models (mostly diff
 ### Neutron-star matter
 A denoising diffusion model that reconstructs the equation of state from sparse astrophysical observations, with a nuclear-theory prior and perturbative-QCD and astrophysical constraints enforced exactly.
 
-Paper: [arXiv:2608.17457](https://arxiv.org/abs/2608.17457)
+Paper: [arXiv:2608.17457](https://arxiv.org/abs/2608.17457) · Code: [Neutron_Star_Matter_Diffusion](https://github.com/JuliaYu24/Neutron_Star_Matter_Diffusion)
 
 ### Gravitational form factors of the proton
 A diffusion model trained on synthetic curves that reconstructs $A(t)$, $J(t)$ and $D(t)$ from a few noisy data points and gives the nucleon D-term.
